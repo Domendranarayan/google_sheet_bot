@@ -1,0 +1,23 @@
+#envoirment variables
+.env
+*.env
+
+#google service account JSON file
+*.JSON
+
+
+#python cache files
+__pycache__/
+*.pyc
+
+# virtual envoironment folders
+venv/
+env/
+
+# Django static files
+staticfiles/
+
+# OS / Editor files
+
+.Ds_Store
+.vscode
