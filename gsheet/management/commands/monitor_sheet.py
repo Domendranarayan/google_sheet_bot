@@ -5,6 +5,8 @@ from django.conf import settings
 
 from googleapiclient.discovery import build
 from google.oauth2.service_account import Credentials
+from pathlib import Path
+BASE_DIR=Path(__file__).resolve().parent.parent.parent
 
 from twilio.rest import Client
 from gsheet.models import ProcessedRow
@@ -19,7 +21,7 @@ class Command(BaseCommand):
         RANGE = 'Sheet1!A2:B'
 
         creds = Credentials.from_service_account_file(
-            'sheet-bot-491801-2761341cfce0.json',
+            BASE_DIR/'sheet-bot-491801-2761341cfce0.json',
             scopes=["https://www.googleapis.com/auth/spreadsheets.readonly"]
         )
 
